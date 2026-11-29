@@ -4,6 +4,7 @@ date: "2026-11-29T11:50:41.071Z"
 draft: false
 tags: ["solo-developer", "cross-border-payments", "indie-saas"]
 distribute: true
+distributed: devto
 ---
 
 # Common Mistakes New Indie SaaS Founders Make
