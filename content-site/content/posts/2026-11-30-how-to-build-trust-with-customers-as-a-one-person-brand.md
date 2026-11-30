@@ -4,6 +4,7 @@ date: "2026-11-30T13:28:23.276Z"
 draft: false
 tags: ["solo-developer", "cross-border-payments", "indie-saas"]
 distribute: true
+distributed: devto
 ---
 
 Here is a concise, actionable guide on building trust as a solo founder.
