@@ -4,6 +4,7 @@ date: "2026-12-04T04:09:47.167Z"
 draft: false
 tags: ["solo-developer", "cross-border-payments", "indie-saas"]
 distribute: true
+distributed: devto
 ---
 
 # Stripe vs Paddle vs Lemon Squeezy: A Practical Comparison for Indie Makers
