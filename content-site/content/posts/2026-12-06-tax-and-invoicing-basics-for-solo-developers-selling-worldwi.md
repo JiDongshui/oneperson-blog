@@ -4,6 +4,7 @@ date: "2026-12-06T11:47:00.951Z"
 draft: false
 tags: ["solo-developer", "cross-border-payments", "indie-saas"]
 distribute: true
+distributed: devto
 ---
 
 # Tax and Invoicing Basics for Solo Developers Selling Worldwide
