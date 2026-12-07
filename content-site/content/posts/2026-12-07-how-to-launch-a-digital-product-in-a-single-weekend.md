@@ -4,6 +4,7 @@ date: "2026-12-07T13:11:33.194Z"
 draft: false
 tags: ["solo-developer", "cross-border-payments", "indie-saas"]
 distribute: true
+distributed: devto
 ---
 
 # How to Launch a Digital Product in a Single Weekend
