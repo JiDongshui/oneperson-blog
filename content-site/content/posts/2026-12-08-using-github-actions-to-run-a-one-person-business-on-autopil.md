@@ -4,6 +4,7 @@ date: "2026-12-08T14:17:06.612Z"
 draft: false
 tags: ["solo-developer", "cross-border-payments", "indie-saas"]
 distribute: true
+distributed: devto
 ---
 
 # Using GitHub Actions to Run a One-Person Business on Autopilot
