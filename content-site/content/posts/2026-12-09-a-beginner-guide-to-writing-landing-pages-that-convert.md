@@ -4,6 +4,7 @@ date: "2026-12-09T16:30:17.284Z"
 draft: false
 tags: ["solo-developer", "cross-border-payments", "indie-saas"]
 distribute: true
+distributed: devto
 ---
 
 # A Beginner Guide to Writing Landing Pages That Convert
