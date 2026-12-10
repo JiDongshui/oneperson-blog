@@ -4,6 +4,7 @@ date: "2026-12-10T18:00:39.688Z"
 draft: false
 tags: ["solo-developer", "cross-border-payments", "indie-saas"]
 distribute: true
+distributed: devto
 ---
 
 # SEO Basics for Solo Developer Blogs
