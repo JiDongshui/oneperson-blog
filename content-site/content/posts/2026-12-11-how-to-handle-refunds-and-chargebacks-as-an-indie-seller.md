@@ -4,6 +4,7 @@ date: "2026-12-11T19:24:50.806Z"
 draft: false
 tags: ["solo-developer", "cross-border-payments", "indie-saas"]
 distribute: true
+distributed: devto
 ---
 
 Refunds and chargebacks are inevitable when you sell software or digital products. Even if your product is excellent, some customers will change their minds, some cards will be stolen, and some disputes will be filed by people who never contacted you first. For a one-person company, a single chargeback can wipe out the profit from several sales, and a high chargeback rate can get your payment processor to freeze your account or drop you entirely.
