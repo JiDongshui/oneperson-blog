@@ -4,6 +4,7 @@ date: "2026-12-12T18:01:41.780Z"
 draft: false
 tags: ["solo-developer", "cross-border-payments", "indie-saas"]
 distribute: true
+distributed: devto
 ---
 
 Here's a draft article on building a newsletter audience before you have a product.
