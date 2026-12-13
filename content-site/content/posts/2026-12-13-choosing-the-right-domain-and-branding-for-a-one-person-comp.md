@@ -4,6 +4,7 @@ date: "2026-12-13T17:30:09.421Z"
 draft: false
 tags: ["solo-developer", "cross-border-payments", "indie-saas"]
 distribute: true
+distributed: devto
 ---
 
 ## Choosing the Right Domain and Branding for a One-Person Company
