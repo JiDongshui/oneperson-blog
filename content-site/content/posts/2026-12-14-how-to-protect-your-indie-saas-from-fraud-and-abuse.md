@@ -4,6 +4,7 @@ date: "2026-12-14T19:00:27.990Z"
 draft: false
 tags: ["solo-developer", "cross-border-payments", "indie-saas"]
 distribute: true
+distributed: devto
 ---
 
 # How to Protect Your Indie SaaS from Fraud and Abuse
