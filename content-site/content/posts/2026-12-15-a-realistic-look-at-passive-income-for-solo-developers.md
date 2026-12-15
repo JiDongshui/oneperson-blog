@@ -4,6 +4,7 @@ date: "2026-12-15T22:57:39.215Z"
 draft: false
 tags: ["solo-developer", "cross-border-payments", "indie-saas"]
 distribute: true
+distributed: devto
 ---
 
 # A Realistic Look at Passive Income for Solo Developers
