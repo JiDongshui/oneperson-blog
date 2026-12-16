@@ -4,6 +4,7 @@ date: "2026-12-16T14:15:27.009Z"
 draft: false
 tags: ["solo-developer", "cross-border-payments", "indie-saas"]
 distribute: true
+distributed: devto
 ---
 
 # How to Onboard Your First Paying Customers
