@@ -4,6 +4,7 @@ date: "2026-12-17T09:42:22.042Z"
 draft: false
 tags: ["solo-developer", "cross-border-payments", "indie-saas"]
 distribute: true
+distributed: devto
 ---
 
 # Simple Analytics Every Solo Founder Should Track
