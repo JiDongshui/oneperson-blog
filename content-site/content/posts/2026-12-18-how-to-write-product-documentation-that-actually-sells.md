@@ -4,6 +4,7 @@ date: "2026-12-18T09:28:59.169Z"
 draft: false
 tags: ["solo-developer", "cross-border-payments", "indie-saas"]
 distribute: true
+distributed: devto
 ---
 
 # How to Write Product Documentation That Actually Sells
