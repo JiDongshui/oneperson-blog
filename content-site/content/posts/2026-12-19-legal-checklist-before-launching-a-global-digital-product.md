@@ -4,6 +4,7 @@ date: "2026-12-19T09:06:03.564Z"
 draft: false
 tags: ["solo-developer", "cross-border-payments", "indie-saas"]
 distribute: true
+distributed: devto
 ---
 
 # Legal Checklist Before Launching a Global Digital Product
