@@ -4,6 +4,7 @@ date: "2026-12-20T09:16:06.095Z"
 draft: false
 tags: ["solo-developer", "cross-border-payments", "indie-saas"]
 distribute: true
+distributed: devto
 ---
 
 # Time Management Systems That Work for Solo Founders
