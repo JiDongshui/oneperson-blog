@@ -4,6 +4,7 @@ date: "2026-12-21T10:26:46.697Z"
 draft: false
 tags: ["solo-developer", "cross-border-payments", "indie-saas"]
 distribute: true
+distributed: devto
 ---
 
 # How to Outsource Your First Tasks Without Losing Control
