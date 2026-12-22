@@ -4,6 +4,7 @@ date: "2026-12-22T10:04:46.336Z"
 draft: false
 tags: ["solo-developer", "cross-border-payments", "indie-saas"]
 distribute: true
+distributed: devto
 ---
 
 # Turning a Technical Skill into a Recurring Revenue Product
