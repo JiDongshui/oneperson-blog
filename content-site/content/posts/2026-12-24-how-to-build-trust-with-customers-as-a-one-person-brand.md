@@ -4,6 +4,7 @@ date: "2026-12-24T10:13:14.954Z"
 draft: false
 tags: ["solo-developer", "cross-border-payments", "indie-saas"]
 distribute: true
+distributed: devto
 ---
 
 # How to Build Trust With Customers as a One-Person Brand
