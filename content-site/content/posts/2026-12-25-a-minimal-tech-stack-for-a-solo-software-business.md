@@ -4,6 +4,7 @@ date: "2026-12-25T10:22:25.544Z"
 draft: false
 tags: ["solo-developer", "cross-border-payments", "indie-saas"]
 distribute: true
+distributed: devto
 ---
 
 # A Minimal Tech Stack for a Solo Software Business
