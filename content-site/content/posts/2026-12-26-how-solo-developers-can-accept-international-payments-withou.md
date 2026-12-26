@@ -4,6 +4,7 @@ date: "2026-12-26T09:49:41.280Z"
 draft: false
 tags: ["solo-developer", "cross-border-payments", "indie-saas"]
 distribute: true
+distributed: devto
 ---
 
 # How Solo Developers Can Accept International Payments Without High Fees
