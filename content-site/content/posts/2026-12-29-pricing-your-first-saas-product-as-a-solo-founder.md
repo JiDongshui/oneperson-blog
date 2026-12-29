@@ -4,6 +4,7 @@ date: "2026-12-29T10:50:30.726Z"
 draft: false
 tags: ["solo-developer", "cross-border-payments", "indie-saas"]
 distribute: true
+distributed: devto
 ---
 
 # Pricing Your First SaaS Product as a Solo Founder
