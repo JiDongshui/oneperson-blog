@@ -4,6 +4,7 @@ date: "2027-01-01T10:57:19.892Z"
 draft: false
 tags: ["solo-developer", "cross-border-payments", "indie-saas"]
 distribute: true
+distributed: devto
 ---
 
 # Why One-Person Companies Should Automate Their Content Pipeline
